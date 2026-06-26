@@ -1,10 +1,9 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro de Lotes</title>
-
 </head>
 
 <body>
@@ -13,19 +12,27 @@
 
     <form id="formLote">
 
-        <label>Descrição (quadra e Lote)</label>
-        <input type="text" id="Descrição"><br><br>
+        <label>Descrição (Quadra e Lote)</label><br>
+        <input type="text" id="descricao" required><br><br>
 
-        <label>Comprimento (em metros)</label>
-        <input type="text" id="Comprimento"><br><br>
+        <label>Comprimento (em metros)</label><br>
+        <input type="number" id="comprimento" required><br><br>
 
-        <label>Largura (em metros)</label>
-        <input type="text" id="Largura"><br><br>
-<button>CADASTRAR</button>
+        <label>Largura (em metros)</label><br>
+        <input type="number" id="largura" required><br><br>
+
+        <button type="submit">Cadastrar</button>
+
     </form>
+
     <hr>
+
     <h2>Lista de Lotes</h2>
-     <div id="listadeLotes"></div>
-     <script src="js/script.js"></script>
+
+    <div id="listaLotes"></div>
+
+    <script src="js/script.js"></script>
+
 </body>
+
 </html>
